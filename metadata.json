@@ -1,0 +1,5 @@
+{
+  "name": "AI Glossary Generator",
+  "description": "An application that analyzes an uploaded document about Large Language Models and generates a glossary of key terms with explanations and examples.",
+  "requestFramePermissions": []
+}
